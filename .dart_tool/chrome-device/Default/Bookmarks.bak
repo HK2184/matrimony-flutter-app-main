@@ -1,0 +1,62 @@
+{
+   "checksum": "2cedaca691533221987141c990f3420d",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13286786872328099",
+            "date_last_used": "0",
+            "guid": "7f1a39f3-9692-4bcc-8f85-00f8e0461e29",
+            "id": "7",
+            "name": "*Arihant SST Term 2 WWW.EXAMSAKHA.IN.pdf",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "file:///D:/Ganesh/Class/Arihant%20SST%20Term%202%20WWW.EXAMSAKHA.IN.pdf",
+            "visit_count": 0
+         } ],
+         "date_added": "13409166860151589",
+         "date_last_used": "0",
+         "date_modified": "13286786872328099",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13409166860151589",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [ {
+            "date_added": "13331531170092981",
+            "date_last_used": "0",
+            "guid": "3be4fca2-c0e5-45ec-954d-ea81f2698974",
+            "id": "6",
+            "name": "https://www.jeeadv.ac.in/archive.html",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.jeeadv.ac.in/archive.html",
+            "visit_count": 0
+         } ],
+         "date_added": "13409166860151589",
+         "date_last_used": "0",
+         "date_modified": "13331531170092981",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCFa05d+aAQAAKg4QABgBIAAoBjAAOABAABIAKhhHeEZZNGNwM1BvK0swQTJhcmN4SldBPT1IA6AGDBKsAQgHEqcBChwrekRySld1cktET01mRi84ODZmQnYySU1yMDA9EiQ3ZjFhMzlmMy05NjkyLTRiY2MtOGY4NS0wMGY4ZTA0NjFlMjkYACAAKAAwtNOh7o4xOPO4sMWBMEDzuLDFgTBKHHZQZk9oeFdFVDZkb1BDSWQvemVkTE5ITEZrTT1aHiIcL3RCb0p2YmNrWjdLZ08wYVdpWW10dkRzMTJrPWV3cGyjwj4CYAUSjgEIARKJAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkMTEwMGE5ZWYtMzk2MS01MmYwLWFiNmUtODk3NGM3MDc0OTRiGAAgACgAML35jqLWLzjdmP+K8S9A3Zj/ivEvShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAAMI+AmAAEqwBCAYSpwEKHHpSRGdjRiswZzU5VnA3eWV4OHdCc1phQnlvZz0SJDNiZTRmY2EyLWMwZTUtNDVlYy05NTRkLWVhODFmMjY5ODk3NBgAIAAoADDsqt7jjDE4hq7e44wxQIau3uOMMUocR1A0NGtxemVCTzJXWWJuY0RORzg1UGxKWjBRPVoeIhxnLzBBYjlOR0pubFYrRnNqSmUwVzVSZ3hocWs9ZQAAAADCPgJgBRKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQ0ODhkODQzMi1hNzZkLTUzYTAtYTAzMi05MTU2ZjYwZGNiNGQYACAAKAAwvfmOotYvOOyY/4rxL0DsmP+K8S9KHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAASjgEIAhKJAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkODRmODM3ODItNTc3ZC01YmYyLThkMWQtZGNjMWRlZmI4YTgwGAAgACgAML35jqLWLzj8mP+K8S9A/Jj/ivEvShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9WgBlAAAAAMI+AmAAMAA4AA==",
+   "version": 1
+}

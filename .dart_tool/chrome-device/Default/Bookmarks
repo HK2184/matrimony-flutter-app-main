@@ -1,0 +1,52 @@
+{
+   "checksum": "363712dd540ee25b962575602b840db5",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13286786872328099",
+            "date_last_used": "0",
+            "guid": "7f1a39f3-9692-4bcc-8f85-00f8e0461e29",
+            "id": "7",
+            "name": "*Arihant SST Term 2 WWW.EXAMSAKHA.IN.pdf",
+            "type": "url",
+            "url": "file:///D:/Ganesh/Class/Arihant%20SST%20Term%202%20WWW.EXAMSAKHA.IN.pdf"
+         } ],
+         "date_added": "13409166860151589",
+         "date_last_used": "0",
+         "date_modified": "13286786872328099",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13409166860151589",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [ {
+            "date_added": "13331531170092981",
+            "date_last_used": "0",
+            "guid": "3be4fca2-c0e5-45ec-954d-ea81f2698974",
+            "id": "6",
+            "name": "https://www.jeeadv.ac.in/archive.html",
+            "type": "url",
+            "url": "https://www.jeeadv.ac.in/archive.html"
+         } ],
+         "date_added": "13409166860151589",
+         "date_last_used": "0",
+         "date_modified": "13331531170092981",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}
